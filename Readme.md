@@ -3,11 +3,6 @@
   <img src="https://user-images.githubusercontent.com/74038190/216649426-0c2ee152-84d8-4707-85c4-27a378d2f78a.gif" width="100%" style="max-width:900px;" />
 </div>
 
-<!-- ✨ Typing Animation -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=1000&lines=Hi+%F0%9F%91%8B%2C+I'm+Alex;Data%20Analyst;Welcome+to+my+GitHub+profile!" alt="Typing SVG" width="100%" />
-</p>
-
 - 🌱 I am currently learning web scrapping and data cleaning  
 - 🤔 Find good data analyst projects  
 - 📫 Contact me via telegram @notAlyosha  
