@@ -1,9 +1,5 @@
 <!-- 🔝 Banner GIF -->
 
-- 🌱 I am currently learning web scrapping and data cleaning  
-- 🤔 Find good data analyst projects  
-- 📫 Contact me via telegram **@notAlyosha**
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=attendeee&" alt="attendeee" />
 </p>
